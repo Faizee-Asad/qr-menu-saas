@@ -1,0 +1,10 @@
+# Root protection when the repository root sits inside Apache's document root.
+# On Hostinger, point the domain DocumentRoot to /public_html if possible,
+# or keep /app, /config, /database, and /storage inaccessible from the web.
+
+Options -Indexes
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^(app|config|database|storage)(/|$) - [F,L]
+</IfModule>

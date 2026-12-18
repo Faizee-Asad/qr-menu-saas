@@ -1,0 +1,3 @@
+# Keep directory tracked in git while ignoring cached files
+*
+!.gitignore
