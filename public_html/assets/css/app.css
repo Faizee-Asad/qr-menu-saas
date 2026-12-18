@@ -189,6 +189,432 @@ code {
     background: var(--color-accent-dark);
 }
 
+.btn-outline {
+    background: transparent;
+    border-color: var(--color-border);
+    color: var(--color-text);
+}
+
+.btn-outline:hover {
+    background: var(--color-bg);
+    border-color: var(--color-primary);
+    color: var(--color-primary);
+}
+
+.btn-sm {
+    min-height: 38px;
+    padding: 0.45rem 0.9rem;
+    font-size: 0.875rem;
+}
+
+.btn-block {
+    width: 100%;
+}
+
+.inline-form {
+    display: inline-flex;
+    margin: 0;
+}
+
+/* Auth & Forms */
+.auth-section {
+    padding: 1rem 0 2rem;
+}
+
+.auth-card {
+    max-width: 440px;
+    margin: 0 auto;
+    padding: 1.75rem;
+}
+
+.auth-header {
+    margin-bottom: 1.5rem;
+}
+
+.auth-header h1 {
+    margin: 0 0 0.375rem;
+    font-size: 1.5rem;
+}
+
+.auth-header p {
+    margin: 0;
+    color: var(--color-text-muted);
+    font-size: 0.925rem;
+}
+
+.form-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.375rem;
+}
+
+.form-group label {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: var(--color-text);
+}
+
+.label-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+}
+
+.text-link {
+    font-size: 0.825rem;
+    font-weight: 500;
+}
+
+.form-control {
+    width: 100%;
+    min-height: 44px;
+    padding: 0.625rem 0.875rem;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-sm);
+    font-family: inherit;
+    font-size: 0.95rem;
+    color: var(--color-text);
+    background: var(--color-surface);
+    transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.form-control:focus {
+    outline: none;
+    border-color: var(--color-primary);
+    box-shadow: 0 0 0 3px rgba(15, 92, 77, 0.14);
+}
+
+.form-control.is-invalid {
+    border-color: #dc2626;
+}
+
+.field-error {
+    color: #b91c1c;
+    font-size: 0.8rem;
+    font-weight: 500;
+}
+
+.auth-footer-note {
+    margin: 1.25rem 0 0;
+    text-align: center;
+    font-size: 0.9rem;
+    color: var(--color-text-muted);
+}
+
+/* ==========================================================================
+   Marketing Landing & Pricing
+   ========================================================================== */
+
+.landing-hero {
+    padding: 1.5rem 0 2.5rem;
+}
+
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    align-items: center;
+}
+
+.hero-copy h1 {
+    margin: 0 0 0.875rem;
+    font-size: 2rem;
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+}
+
+.hero-trust {
+    margin: 0;
+    font-size: 0.85rem;
+    color: var(--color-text-muted);
+}
+
+.hero-mockup-wrap {
+    display: flex;
+    justify-content: center;
+}
+
+.phone-mockup {
+    width: 100%;
+    max-width: 310px;
+    background: #111827;
+    border-radius: 32px;
+    padding: 12px;
+    box-shadow: 0 20px 45px rgba(15, 23, 42, 0.22);
+}
+
+.phone-notch {
+    width: 96px;
+    height: 14px;
+    background: #1f2937;
+    border-radius: 999px;
+    margin: 0 auto 10px;
+}
+
+.phone-screen {
+    background: #f6f8f7;
+    border-radius: 22px;
+    padding: 0.875rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.55rem;
+}
+
+.mock-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.9rem;
+}
+
+.mock-table {
+    background: var(--color-primary);
+    color: #fff;
+    font-size: 0.7rem;
+    font-weight: 700;
+    padding: 0.15rem 0.5rem;
+    border-radius: 999px;
+}
+
+.mock-search {
+    background: #ffffff;
+    border: 1px solid var(--color-border);
+    border-radius: 999px;
+    padding: 0.4rem 0.75rem;
+    font-size: 0.78rem;
+    color: var(--color-text-muted);
+}
+
+.mock-tabs {
+    display: flex;
+    gap: 0.35rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+.mock-tabs span {
+    padding: 0.25rem 0.65rem;
+    border-radius: 999px;
+    background: #ffffff;
+    color: var(--color-text-muted);
+}
+
+.mock-tabs span.is-on {
+    background: var(--color-primary);
+    color: #ffffff;
+}
+
+.mock-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #ffffff;
+    border: 1px solid var(--color-border);
+    border-radius: 10px;
+    padding: 0.55rem 0.65rem;
+}
+
+.mock-item.is-dim {
+    opacity: 0.55;
+}
+
+.mock-item-name {
+    font-weight: 700;
+    font-size: 0.82rem;
+}
+
+.mock-item-price {
+    font-size: 0.72rem;
+    color: var(--color-text-muted);
+}
+
+.mock-add {
+    font-size: 0.72rem;
+    font-weight: 700;
+    color: var(--color-primary);
+    border: 1px solid var(--color-primary);
+    padding: 0.18rem 0.5rem;
+    border-radius: 6px;
+}
+
+.mock-cart-bar {
+    margin-top: 0.25rem;
+    background: var(--color-primary);
+    color: #ffffff;
+    border-radius: 10px;
+    padding: 0.55rem 0.75rem;
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.76rem;
+    font-weight: 700;
+}
+
+.landing-section {
+    padding: 2.5rem 0;
+}
+
+.section-alt {
+    background: var(--color-surface);
+    border-top: 1px solid var(--color-border);
+    border-bottom: 1px solid var(--color-border);
+}
+
+.section-head {
+    text-align: center;
+    margin-bottom: 1.75rem;
+}
+
+.section-head h2 {
+    margin: 0 0 0.4rem;
+    font-size: 1.6rem;
+}
+
+.section-head p {
+    margin: 0;
+    color: var(--color-text-muted);
+}
+
+.steps-grid,
+.features-grid,
+.pricing-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+}
+
+.step-num {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    border-radius: 999px;
+    background: var(--color-primary);
+    color: #ffffff;
+    font-weight: 700;
+    margin-bottom: 0.75rem;
+}
+
+.step-card h3,
+.feature-card h3 {
+    margin: 0 0 0.4rem;
+    font-size: 1.05rem;
+}
+
+.step-card p,
+.feature-card p {
+    margin: 0;
+    color: var(--color-text-muted);
+    font-size: 0.925rem;
+}
+
+.pricing-card {
+    display: flex;
+    flex-direction: column;
+    gap: 0.875rem;
+}
+
+.pricing-card.is-featured {
+    border: 2px solid var(--color-primary);
+    box-shadow: var(--shadow-md);
+}
+
+.pricing-card h3 {
+    margin: 0;
+    font-size: 1.2rem;
+}
+
+.pricing-amount {
+    display: flex;
+    align-items: baseline;
+    gap: 0.35rem;
+}
+
+.pricing-amount strong {
+    font-size: 1.9rem;
+}
+
+.pricing-amount span {
+    color: var(--color-text-muted);
+    font-size: 0.9rem;
+}
+
+.plan-features {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+    font-size: 0.925rem;
+    flex: 1;
+}
+
+.cycle-switch {
+    display: inline-flex;
+    gap: 0.4rem;
+}
+
+.faq-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.faq-item summary {
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.faq-item p {
+    margin: 0.65rem 0 0;
+    color: var(--color-text-muted);
+    font-size: 0.925rem;
+}
+
+.cta-banner {
+    text-align: center;
+    background: var(--color-primary);
+    color: #ffffff;
+    border: none;
+    padding: 2.25rem 1.5rem;
+}
+
+.cta-banner h2 {
+    margin: 0 0 0.5rem;
+}
+
+.cta-banner p {
+    margin: 0 0 1.25rem;
+    opacity: 0.9;
+}
+
+@media (min-width: 768px) {
+    .hero-grid {
+        grid-template-columns: 1.15fr 0.85fr;
+    }
+
+    .hero-copy h1 {
+        font-size: 2.65rem;
+    }
+
+    .steps-grid,
+    .pricing-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .features-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
 /* Cards */
 .card {
     background: var(--color-surface);

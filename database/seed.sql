@@ -59,7 +59,8 @@ VALUES
     ('announcement_banner', ''),
     ('trial_days', '14'),
     ('grace_days', '3'),
-    ('gst_percent', '18')
+    ('gst_percent', '18'),
+    ('require_email_verification', '0')
 ON DUPLICATE KEY UPDATE `value` = VALUES(`value`);
 
 -- ----------------------------------------------------------------------------

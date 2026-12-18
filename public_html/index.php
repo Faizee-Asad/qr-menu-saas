@@ -23,6 +23,15 @@ Config::load($rootPath . '/config/config.php');
 // 2. Configure PHP runtime & error handling
 date_default_timezone_set((string) Config::get('app.timezone', 'Asia/Kolkata'));
 
+if (!headers_sent()) {
+    header('X-Frame-Options: SAMEORIGIN');
+    header('X-Content-Type-Options: nosniff');
+    header('Referrer-Policy: strict-origin-when-cross-origin');
+    if (!empty($_SERVER['HTTPS']) && strtolower((string) $_SERVER['HTTPS']) !== 'off') {
+        header('Strict-Transport-Security: max-age=31536000; includeSubDomains');
+    }
+}
+
 if (Config::get('app.debug', false)) {
     ini_set('display_errors', '1');
     error_reporting(E_ALL);

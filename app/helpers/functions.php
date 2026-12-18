@@ -137,7 +137,11 @@ function abort(int $code = 404, string $message = ''): never
         ], $code);
     }
 
-    $errorView = $code === 404 ? 'errors/404' : 'errors/500';
+    $errorView = match ($code) {
+        403     => 'errors/403',
+        404     => 'errors/404',
+        default => 'errors/500',
+    };
     $viewsDir  = (string) Config::get('paths.app') . '/views';
 
     if (is_file($viewsDir . '/' . $errorView . '.php')) {
