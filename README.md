@@ -1,6 +1,67 @@
-# Restaurant QR Menu SaaS
+<p align="center">
+  <img src="docs/assets/banner.svg" alt="Restaurant QR Menu SaaS — digital menus, table QR codes, WhatsApp ordering, scan analytics and Razorpay subscriptions" width="100%">
+</p>
 
-A cloud-based, multi-tenant **QR Menu SaaS** built for restaurants and cafés to sign up, manage digital menus, generate table QR codes, track scans, and accept subscription payments — designed to run smoothly on shared hosting (Hostinger) with zero framework or build-step dependencies.
+<h1 align="center">Restaurant QR Menu SaaS</h1>
+
+<p align="center">
+  <strong>Turn every table into a digital menu.</strong><br>
+  A cloud-based, multi-tenant QR menu platform for restaurants and cafés — sign up, build your menu,
+  print table QR codes, take WhatsApp orders, track every scan, and collect subscription payments.
+</p>
+
+<p align="center">
+  <img alt="PHP 8.1+" src="https://img.shields.io/badge/PHP-8.1%2B-777BB4?style=for-the-badge&logo=php&logoColor=white">
+  <img alt="MySQL 8" src="https://img.shields.io/badge/MySQL-8-4479A1?style=for-the-badge&logo=mysql&logoColor=white">
+  <img alt="No framework" src="https://img.shields.io/badge/Framework-None%20Needed-16a34a?style=for-the-badge">
+  <img alt="Razorpay" src="https://img.shields.io/badge/Payments-Razorpay-0C2451?style=for-the-badge">
+  <img alt="PWA" src="https://img.shields.io/badge/PWA-Offline%20Ready-5A0FC8?style=for-the-badge&logo=pwa&logoColor=white">
+</p>
+
+<p align="center">
+  <a href="#-features">Features</a> ·
+  <a href="#-how-it-works">How It Works</a> ·
+  <a href="#-plans">Plans</a> ·
+  <a href="#local-setup">Local Setup</a> ·
+  <a href="#hostinger-shared-hosting-deployment-guide-no-ssh-required">Deployment</a> ·
+  <a href="#security-checklist">Security</a>
+</p>
+
+> **Built for real-world hosting:** plain PHP 8.1+ and MySQL, **zero framework and zero build-step dependencies** — it runs smoothly even on shared hosting (Hostinger), so a small restaurant can go live without a DevOps team.
+
+---
+
+## ✨ Features
+
+| Area | What you get |
+|---|---|
+| 🍽️ **Digital Menu** | Categories, items, variants & add-ons, veg/non-veg, sold-out toggle, drag-and-drop reorder, item photos (auto WebP) |
+| 📱 **Table QR Codes** | Styled QR generation per table, download & printable QR sheets for the dining floor |
+| 💬 **WhatsApp Ordering** | Cart → WhatsApp order flow, plus a one-tap **Call Waiter** button for guests |
+| 🎨 **Menu Themes** | Public menu themes, search & filters, item detail sheet, PWA-lite with offline service worker |
+| 📊 **Scan Analytics** | Track menu scans and guest activity with a Chart.js analytics dashboard |
+| 💳 **Subscriptions** | Trial, Starter & Pro plans with limits, expiry lock, Razorpay payments, webhooks & invoices |
+| 🏢 **Multi-Tenant** | Every restaurant is fully isolated — tenant-scoped queries on every request |
+| 🛡️ **Super Admin** | Manage restaurants, plans, payments, settings and audit logs from one panel |
+| 🔐 **Security First** | PDO prepared statements, CSRF on every state-changing route, bcrypt passwords, rate limiting, verified image uploads |
+
+## 🔄 How It Works
+
+1. **Restaurant signs up** — a 14-day free trial starts automatically.
+2. **Owner builds the menu** — categories, items, prices, photos, variants and add-ons from the dashboard.
+3. **Tables get QR codes** — generate, style and print a QR sheet for every table.
+4. **Guests scan & order** — the menu opens instantly on their phone (no app install), they add items to the cart and order on WhatsApp, or tap Call Waiter.
+5. **Owner grows with data** — scan analytics show what guests actually look at; upgrading is one Razorpay payment away.
+
+## 💰 Plans
+
+| Plan | Price | Items | Categories | Tables | Highlights |
+|---|---|---|---|---|---|
+| **Trial** | Free · 14 days | 50 | 10 | 5 | Images, WhatsApp ordering, basic analytics |
+| **Starter** | ₹299/mo · ₹2,990/yr | 150 | 30 | 25 | Variants & add-ons, WhatsApp ordering, basic analytics |
+| **Pro** | ₹699/mo · ₹6,990/yr | Unlimited | Unlimited | Unlimited | Advanced analytics, multi-language, remove branding, custom domain |
+
+---
 
 ## Tech Stack
 
@@ -105,3 +166,24 @@ A cloud-based, multi-tenant **QR Menu SaaS** built for restaurants and cafés to
 - [x] **Milestone 10:** Super admin panel
 - [x] **Milestone 11:** Landing page, pricing, demo menu, SEO
 - [x] **Milestone 12:** Hardening (security pass, caching, PWA service worker, README + deployment guide)
+
+---
+
+## 🗺️ Roadmap
+
+- [ ] Live demo deployment with a public demo restaurant
+- [ ] Screenshots & product tour in this README
+- [ ] Multi-language public menus (Pro)
+- [ ] Custom domain onboarding guide (Pro)
+
+## 👤 Author
+
+**Asad Faizee** — builder of [UtilzyHub](https://utilzyhub.com/) (free online tools) and [BharatSkills](https://github.com/Faizee-Asad/BharatSkills) (India-first AI agent skills).
+
+- 🌐 Portfolio: [asadfaizee.is-a.dev](https://asadfaizee.is-a.dev/)
+- 🐙 GitHub: [@Faizee-Asad](https://github.com/Faizee-Asad)
+- 🐦 X / Twitter: [@faizee_asad](https://twitter.com/faizee_asad)
+
+## 📄 License
+
+All rights reserved © Asad Faizee. This is a commercial SaaS product — please contact the author before reusing the code.
